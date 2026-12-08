@@ -38,6 +38,113 @@
     <div class="cards">
       <a href="https://app1-link.com" target="_blank" class="card">App 1</a>
       <a href="https://app2-link.com" target="_blank" class="card">App 2</a>
+        <!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>मेरी वेबसाइट - Games Section</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #121212;
+      color: #ffffff;
+    }
+
+    /* GAMES सेक्शन की स्टाइलिंग */
+    #games-section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 24px;
+      background-color: #1e1e1e;
+      border-radius: 12px;
+      text-align: center;
+    }
+
+    .games-heading {
+      font-size: 2.5rem;
+      font-weight: 800;
+      text-transform: uppercase; /* बड़े अक्षरों में GAMES */
+      letter-spacing: 3px;
+      margin-bottom: 24px;
+      color: #00e5ff;
+    }
+
+    .games-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .game-card {
+      background-color: #2a2a2a;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #383838;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .game-card:hover {
+      transform: translateY(-4px);
+      border-color: #00e5ff;
+    }
+
+    .game-card h3 {
+      margin-top: 0;
+      margin-bottom: 10px;
+      font-size: 1.3rem;
+      color: #ffffff;
+    }
+
+    .game-card p {
+      font-size: 0.95rem;
+      color: #cccccc;
+      margin-bottom: 16px;
+    }
+
+    .play-btn {
+      display: inline-block;
+      padding: 10px 18px;
+      background-color: #00e5ff;
+      color: #121212;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 6px;
+    }
+
+    .play-btn:hover {
+      background-color: #00b8d4;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- आपके मौजूदा 4 सेक्शन (Photo, YouTube, Instagram, Discord) यहाँ रहेंगे -->
+
+  <!-- नया 5वां सेक्शन: GAMES -->
+  <section id="games-section">
+    <h2 class="games-heading">GAMES</h2>
+
+    <div class="games-grid">
+      <!-- Game 1 -->
+      <div class="game-card">
+        <h3>Game 1 Name</h3>
+        <p>यहाँ अपने पहले गेम के बारे में छोटी जानकारी लिखें।</p>
+        <a href="https://example.com/game1" target="_blank" class="play-btn">Play Now</a>
+      </div>
+
+      <!-- Game 2 -->
+      <div class="game-card">
+        <h3>Game 2 Name</h3>
+        <p>यहाँ अपने दूसरे गेम के बारे में छोटी जानकारी लिखें।</p>
+        <a href="https://example.com/game2" target="_blank" class="play-btn">Play Now</a>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
     </div>
   </section>
 
@@ -48,3 +155,4 @@
   <script src="script.js"></script>
 </body>
 </html>
+
