@@ -10,14 +10,13 @@
     <style>
         :root {
             --bg-dark: #070b14;
-            --bg-card: rgba(15, 23, 42, 0.72);
-            --bg-card-hover: rgba(23, 35, 62, 0.92);
-            --border-subtle: rgba(148, 163, 184, 0.16);
-            --border-glow: rgba(56, 189, 248, 0.55);
+            --bg-card: rgba(15, 23, 42, 0.78);
+            --bg-card-hover: rgba(23, 35, 62, 0.95);
+            --border-subtle: rgba(148, 163, 184, 0.18);
+            --border-glow: rgba(56, 189, 248, 0.6);
             --text-main: #f8fafc;
             --text-muted: #94a3b8;
             --cyan: #38bdf8;
-            --indigo: #818cf8;
             --purple: #c084fc;
             --pink: #f472b6;
             --emerald: #34d399;
@@ -39,14 +38,13 @@
             position: relative;
         }
 
-        /* Animated Ambient Background */
         .ambient-bg {
             position: fixed;
             inset: 0;
             z-index: -2;
             background:
-                radial-gradient(circle at 12% 18%, rgba(56, 189, 248, 0.16), transparent 42%),
-                radial-gradient(circle at 88% 15%, rgba(168, 85, 247, 0.16), transparent 45%),
+                radial-gradient(circle at 12% 18%, rgba(56, 189, 248, 0.18), transparent 42%),
+                radial-gradient(circle at 88% 15%, rgba(168, 85, 247, 0.18), transparent 45%),
                 radial-gradient(circle at 50% 85%, rgba(14, 165, 233, 0.12), transparent 50%),
                 var(--bg-dark);
         }
@@ -93,14 +91,14 @@
             100% { transform: translate(35px, 25px) scale(1.12); }
         }
 
-        /* Top Navbar with Left Corner "OP Vishal Hub" */
+        /* Navbar */
         .navbar {
             position: sticky;
             top: 0;
             z-index: 50;
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
-            background: rgba(7, 11, 20, 0.75);
+            background: rgba(7, 11, 20, 0.78);
             border-bottom: 1px solid var(--border-subtle);
         }
 
@@ -122,15 +120,15 @@
             text-decoration: none;
             padding: 8px 14px;
             border-radius: 14px;
-            background: linear-gradient(135deg, rgba(56, 189, 248, 0.14), rgba(192, 132, 252, 0.14));
-            border: 1px solid rgba(56, 189, 248, 0.35);
-            box-shadow: 0 0 24px rgba(56, 189, 248, 0.15);
+            background: linear-gradient(135deg, rgba(56, 189, 248, 0.16), rgba(192, 132, 252, 0.16));
+            border: 1px solid rgba(56, 189, 248, 0.4);
+            box-shadow: 0 0 24px rgba(56, 189, 248, 0.18);
             transition: transform 0.25s ease, box-shadow 0.25s ease;
         }
 
         .brand-corner:hover {
             transform: translateY(-2px);
-            box-shadow: 0 0 32px rgba(56, 189, 248, 0.32);
+            box-shadow: 0 0 32px rgba(56, 189, 248, 0.35);
         }
 
         .brand-dot {
@@ -182,7 +180,7 @@
         .nav-link.gaming-pill {
             color: #070b14;
             background: linear-gradient(90deg, var(--cyan), var(--purple));
-            box-shadow: 0 4px 18px rgba(56, 189, 248, 0.3);
+            box-shadow: 0 4px 18px rgba(56, 189, 248, 0.35);
         }
 
         .nav-link.gaming-pill:hover {
@@ -190,7 +188,6 @@
             filter: brightness(1.08);
         }
 
-        /* Main Container */
         .container {
             max-width: 1120px;
             margin: 0 auto;
@@ -200,11 +197,10 @@
             gap: 64px;
         }
 
-        /* Reveal Animation */
         .reveal {
             opacity: 0;
-            transform: translateY(28px);
-            transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+            transform: translateY(24px);
+            transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
         }
 
         .reveal.visible {
@@ -212,19 +208,19 @@
             transform: translateY(0);
         }
 
-        /* Hero / Profile Section */
+        /* Profile Hero */
         .profile-hero {
             position: relative;
-            background: linear-gradient(145deg, rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.55));
+            background: linear-gradient(145deg, rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.62));
             border: 1px solid var(--border-subtle);
             border-radius: 28px;
-            padding: 38px 28px;
+            padding: 40px 28px;
             display: flex;
             flex-direction: column;
             align-items: center;
             text-align: center;
             overflow: hidden;
-            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5);
         }
 
         .profile-hero::before {
@@ -239,13 +235,13 @@
 
         .avatar-ring-wrapper {
             position: relative;
-            width: 168px;
-            height: 168px;
+            width: 176px;
+            height: 176px;
             border-radius: 50%;
             padding: 5px;
             background: conic-gradient(from 0deg, var(--cyan), var(--purple), var(--pink), var(--cyan));
             animation: spinRing 7s linear infinite;
-            box-shadow: 0 0 38px rgba(56, 189, 248, 0.35);
+            box-shadow: 0 0 40px rgba(56, 189, 248, 0.38);
             margin-bottom: 22px;
         }
 
@@ -258,9 +254,12 @@
             height: 100%;
             border-radius: 50%;
             overflow: hidden;
-            background: #0f172a;
+            background: #0b1326;
             animation: counterSpin 7s linear infinite;
             border: 3px solid #070b14;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
 
         @keyframes counterSpin {
@@ -272,6 +271,22 @@
             height: 100%;
             object-fit: cover;
             display: block;
+        }
+
+        .fallback-logo {
+            display: none;
+            width: 100%;
+            height: 100%;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            background: radial-gradient(circle at 30% 25%, #1e3a8a, #090e1a 75%);
+            color: #fff;
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        .fallback-logo.active {
+            display: flex;
         }
 
         .profile-name {
@@ -306,8 +321,8 @@
             font-size: 0.95rem;
             font-weight: 700;
             letter-spacing: 0.4px;
-            background: rgba(30, 41, 59, 0.85);
-            border: 1px solid rgba(148, 163, 184, 0.25);
+            background: rgba(30, 41, 59, 0.88);
+            border: 1px solid rgba(148, 163, 184, 0.28);
             color: #e2e8f0;
             transition: all 0.25s ease;
             animation: roleFloat 3.5s ease-in-out infinite;
@@ -326,7 +341,7 @@
         .role-badge:hover {
             transform: translateY(-3px) scale(1.04);
             border-color: var(--cyan);
-            box-shadow: 0 8px 20px rgba(56, 189, 248, 0.2);
+            box-shadow: 0 8px 20px rgba(56, 189, 248, 0.22);
         }
 
         .profile-bio {
@@ -336,7 +351,6 @@
             line-height: 1.65;
         }
 
-        /* Section Headings */
         .section-header {
             display: flex;
             align-items: center;
@@ -367,7 +381,6 @@
             font-size: 0.95rem;
         }
 
-        /* Grid Cards */
         .grid-2 {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -465,7 +478,7 @@
             color: #070b14;
         }
 
-        /* Animated Gaming Banner ("GAMES") */
+        /* Gaming Section */
         .games-section {
             position: relative;
             background: linear-gradient(135deg, rgba(15, 23, 42, 0.92), rgba(30, 20, 56, 0.85));
@@ -526,8 +539,8 @@
         }
 
         .game-card {
-            background: rgba(9, 14, 26, 0.85);
-            border: 1px solid rgba(148, 163, 184, 0.2);
+            background: rgba(9, 14, 26, 0.88);
+            border: 1px solid rgba(148, 163, 184, 0.22);
             border-radius: 22px;
             padding: 24px;
             display: flex;
@@ -571,15 +584,16 @@
             margin-bottom: 8px;
         }
 
-        .game-file-path {
-            font-family: monospace;
-            font-size: 0.82rem;
-            color: #94a3b8;
-            background: rgba(30, 41, 59, 0.7);
+        .game-status-pill {
+            font-size: 0.8rem;
+            color: var(--emerald);
+            background: rgba(52, 211, 153, 0.12);
+            border: 1px solid rgba(52, 211, 153, 0.3);
             padding: 5px 10px;
             border-radius: 8px;
             display: inline-block;
             margin-bottom: 18px;
+            font-weight: 600;
         }
 
         .play-btn {
@@ -608,7 +622,7 @@
             transform: translateY(1px);
         }
 
-        /* Instant Local Game Modal Player */
+        /* Game Modal */
         .game-modal {
             position: fixed;
             inset: 0;
@@ -618,12 +632,12 @@
             display: none;
             align-items: center;
             justify-content: center;
-            padding: 16px;
+            padding: 14px;
         }
 
         .game-modal.open {
             display: flex;
-            animation: fadeInModal 0.25s ease;
+            animation: fadeInModal 0.22s ease;
         }
 
         @keyframes fadeInModal {
@@ -633,10 +647,10 @@
 
         .game-modal-box {
             width: 100%;
-            max-width: 1120px;
-            height: 88vh;
+            max-width: 1140px;
+            height: 89vh;
             background: #0f172a;
-            border: 1px solid rgba(56, 189, 248, 0.4);
+            border: 1px solid rgba(56, 189, 248, 0.45);
             border-radius: 22px;
             display: flex;
             flex-direction: column;
@@ -661,35 +675,19 @@
             color: var(--cyan);
         }
 
-        .modal-controls {
-            display: flex;
-            gap: 8px;
-        }
-
         .modal-btn {
-            padding: 7px 13px;
+            padding: 7px 14px;
             border-radius: 10px;
-            border: 1px solid rgba(148, 163, 184, 0.25);
-            background: rgba(30, 41, 59, 0.9);
-            color: #f8fafc;
-            font-size: 0.84rem;
-            font-weight: 600;
-            text-decoration: none;
+            border: 1px solid rgba(239, 68, 68, 0.45);
+            background: rgba(239, 68, 68, 0.2);
+            color: #fecaca;
+            font-size: 0.85rem;
+            font-weight: 700;
             cursor: pointer;
             transition: background 0.2s ease;
         }
 
         .modal-btn:hover {
-            background: rgba(56, 189, 248, 0.25);
-        }
-
-        .modal-btn.close-btn {
-            background: rgba(239, 68, 68, 0.2);
-            border-color: rgba(239, 68, 68, 0.45);
-            color: #fecaca;
-        }
-
-        .modal-btn.close-btn:hover {
             background: #ef4444;
             color: #ffffff;
         }
@@ -701,7 +699,6 @@
             background: #070b14;
         }
 
-        /* Footer */
         footer {
             text-align: center;
             padding: 28px 20px 44px;
@@ -726,7 +723,7 @@
     <div class="orb orb-1"></div>
     <div class="orb orb-2"></div>
 
-    <!-- Top Navigation Bar (Left Corner: OP Vishal Hub) -->
+    <!-- Top Navbar (Left Corner: OP Vishal Hub) -->
     <header class="navbar">
         <div class="nav-inner">
             <a href="#profile" class="brand-corner">
@@ -746,10 +743,19 @@
 
     <main class="container">
         <!-- 1. PROFILE SECTION -->
-        <section id="profile" class="profile-hero reveal">
+        <section id="profile" class="profile-hero reveal visible">
             <div class="avatar-ring-wrapper">
                 <div class="avatar-inner">
-                    <img src="opvishal developer.png" alt="OP Vishal Logo & Developer Profile" />
+                    <img
+                        id="profileImg"
+                        src="opvishal developer.png"
+                        alt=""
+                        onerror="handleProfileImgError()"
+                    />
+                    <div id="profileFallback" class="fallback-logo" aria-hidden="true">
+                        <span style="font-size: 1.6rem; font-weight: 900; color: #38bdf8;">OP</span>
+                        <span style="font-size: 0.72rem; letter-spacing: 1px; color: #e2e8f0;">VISHAL</span>
+                    </div>
                 </div>
             </div>
 
@@ -764,12 +770,12 @@
             </div>
 
             <p class="profile-bio">
-                OP Vishal Hub में आपका स्वागत है — जहाँ क्रिएटिविटी, कोडिंग, गेमिंग और बिल्डिंग एक साथ मिलते हैं। यहाँ आप मेरे सोशल चैनल्स, वेबसाइट्स, एप्स और लोकल गेम्स को सीधे खेल सकते हैं।
+                OP Vishal Hub में आपका स्वागत है — जहाँ क्रिएटिविटी, कोडिंग, गेमिंग और बिल्डिंग एक साथ मिलते हैं। यहाँ आप मेरे सोशल चैनल्स, वेबसाइट्स, एप्स और गेम्स को सीधे खेल सकते हैं।
             </p>
         </section>
 
         <!-- 2. CONTACT WITH ME SECTION -->
-        <section id="contact" class="reveal">
+        <section id="contact" class="reveal visible">
             <div class="section-header">
                 <h2 class="section-title">कांटेक्ट विथ मी</h2>
                 <p class="section-subtitle">मेरे YouTube चैनल्स, Instagram और Discord सर्वर से जुड़ें</p>
@@ -807,7 +813,7 @@
         </section>
 
         <!-- 3. MY WEBSITE SECTION -->
-        <section id="websites" class="reveal">
+        <section id="websites" class="reveal visible">
             <div class="section-header">
                 <h2 class="section-title">माय वेबसाइट</h2>
                 <p class="section-subtitle">मेरी बनाई हुई वेबसाइट्स और वेब टूल्स</p>
@@ -831,7 +837,7 @@
         </section>
 
         <!-- 4. MY APPS SECTION -->
-        <section id="apps" class="reveal">
+        <section id="apps" class="reveal visible">
             <div class="section-header">
                 <h2 class="section-title">माय एप्स</h2>
                 <p class="section-subtitle">मेरे दो खास एप्स — सीधे यहाँ से एक्सेस करें</p>
@@ -855,44 +861,34 @@
         </section>
 
         <!-- 5. ANIMATED GAMING SECTION ("GAMES") -->
-        <section id="games" class="games-section reveal">
+        <section id="games" class="games-section reveal visible">
             <div class="gaming-mega-header">
-                <span class="gaming-tag">⚡ Instant Local Folder Arcade ⚡</span>
+                <span class="gaming-tag">⚡ Instant Built-In Arcade ⚡</span>
                 <h2 class="games-mega-title">GAMES</h2>
-                <p class="section-subtitle">किसी भी गेम के Play पर क्लिक करें — फ़ोल्डर से गेम सीधे यहीं खुल जाएगा!</p>
+                <p class="section-subtitle">Play पर क्लिक करें — बिना किसी 404 एरर के गेम सीधे यहीं खुल जाएगा!</p>
             </div>
 
             <div class="games-grid">
-                <!-- Game 1: Level Devil -->
                 <div class="game-card">
                     <div>
                         <span class="game-badge badge-troll">😈 TROLL PLATFORMER</span>
                         <h3 class="game-title">Level Devil</h3>
-                        <span class="game-file-path">📁 ./level_devil_troll_platformer.html</span>
+                        <span class="game-status-pill">✓ Ready to Play (12 Troll Stages)</span>
                         <p class="card-desc">12 मज़ेदार और ट्रिकी ट्रोल लेवल्स वाला प्लेटफ़ॉर्मर गेम। हर कदम पर सरप्राइज़ और ट्रैप्स!</p>
                     </div>
-                    <button
-                        type="button"
-                        class="play-btn"
-                        onclick="openLocalGame('Level Devil', 'level_devil_troll_platformer.html')"
-                    >
+                    <button type="button" class="play-btn" onclick="openGameByKey('levelDevil')">
                         ▶ PLAY NOW
                     </button>
                 </div>
 
-                <!-- Game 2: Arrow Puzzle -->
                 <div class="game-card">
                     <div>
                         <span class="game-badge badge-puzzle">🎯 LOGIC PUZZLE</span>
                         <h3 class="game-title">Arrow Puzzle</h3>
-                        <span class="game-file-path">📁 ./arrow_puzzle_web_game.html</span>
+                        <span class="game-status-pill">✓ Ready to Play (Tap Away Escape)</span>
                         <p class="card-desc">सही दिशा में रास्ता साफ करके तीरों को बाहर निकालें और लेवल क्लियर करें।</p>
                     </div>
-                    <button
-                        type="button"
-                        class="play-btn"
-                        onclick="openLocalGame('Arrow Puzzle', 'arrow_puzzle_web_game.html')"
-                    >
+                    <button type="button" class="play-btn" onclick="openGameByKey('arrowPuzzle')">
                         ▶ PLAY NOW
                     </button>
                 </div>
@@ -904,66 +900,561 @@
         © <span id="year"></span> <strong>OP Vishal Hub</strong> • Creator • YouTuber • Developer • Commentator • Builder
     </footer>
 
-    <!-- Instant Local Game Modal Player -->
+    <!-- Instant Game Modal Player -->
     <div id="gameModal" class="game-modal" role="dialog" aria-modal="true" aria-labelledby="gameModalTitle">
         <div class="game-modal-box">
             <div class="game-modal-top">
                 <span id="gameModalTitle" class="game-modal-title">Playing Game...</span>
-                <div class="modal-controls">
-                    <a id="openDirectTab" href="#" target="_blank" rel="noopener noreferrer" class="modal-btn">नए टैब में खोलें ↗</a>
-                    <button type="button" class="modal-btn close-btn" onclick="closeLocalGame()">✕ बंद करें</button>
-                </div>
+                <button type="button" class="modal-btn" onclick="closeGameModal()">✕ बंद करें</button>
             </div>
-            <iframe id="gameFrame" class="game-iframe" src="" allow="autoplay; fullscreen; gamepad"></iframe>
+            <iframe id="gameFrame" class="game-iframe" allow="autoplay; fullscreen; gamepad"></iframe>
         </div>
     </div>
 
     <script>
         document.getElementById('year').textContent = new Date().getFullYear();
 
-        // Scroll Reveal Observer
-        const revealEls = document.querySelectorAll('.reveal');
-        const observer = new IntersectionObserver(
-            (entries) => {
-                entries.forEach((entry) => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('visible');
-                        observer.unobserve(entry.target);
-                    }
-                });
-            },
-            { threshold: 0.12 }
-        );
-        revealEls.forEach((el) => observer.observe(el));
+        function handleProfileImgError() {
+            const img = document.getElementById('profileImg');
+            const fallback = document.getElementById('profileFallback');
+            if (img) img.style.display = 'none';
+            if (fallback) fallback.classList.add('active');
+        }
 
-        // Open Local Game Directly Inside Hub Modal from Same Folder
+        // Game 1 HTML (Level Devil)
+        const LEVEL_DEVIL_HTML = `<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Level Devil</title>
+    <script src="https://cdn.tailwindcss.com"><\/script>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rubik:wght@600;800&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; user-select: none; -webkit-user-select: none; touch-action: manipulation; }
+        body, html { margin: 0; padding: 0; width: 100%; height: 100%; background-color: #1f0e06; color: #f7dcb4; font-family: 'Rubik', sans-serif; overflow: hidden; }
+        .pixel-font { font-family: 'Press Start 2P', monospace; }
+        #game-wrapper { position: relative; width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; background: radial-gradient(circle at center, #3b1c0c 0%, #1a0b04 100%); }
+        #canvas-container { position: relative; width: 100%; max-width: 1120px; aspect-ratio: 16 / 9; max-height: 100vh; background-color: #e8b87d; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8), 0 0 0 4px #4a2511; border-radius: 12px; overflow: hidden; }
+        canvas { display: block; width: 100%; height: 100%; }
+        .touch-btn { background: rgba(43, 18, 5, 0.55); border: 3px solid rgba(247, 220, 180, 0.5); color: #f7dcb4; backdrop-filter: blur(4px); transition: transform 0.05s, background-color 0.05s; }
+        .touch-btn:active, .touch-btn.active { background: rgba(74, 37, 17, 0.9); border-color: #f7dcb4; transform: scale(0.92); }
+    </style>
+</head>
+<body>
+    <div id="game-wrapper">
+        <div id="canvas-container">
+            <canvas id="gameCanvas" width="960" height="540"></canvas>
+            <div id="hud" class="absolute top-0 left-0 right-0 p-3 sm:p-4 flex items-center justify-between pointer-events-none">
+                <div class="flex items-center gap-2 sm:gap-3 pointer-events-auto">
+                    <button id="btn-levels" class="px-3 py-1.5 sm:px-4 sm:py-2 bg-[#4a2511] hover:bg-[#5e3017] text-[#f7dcb4] border-2 border-[#2b1205] rounded-lg shadow-md flex items-center gap-2 text-xs sm:text-sm font-bold transition active:scale-95">
+                        <span>LEVEL <span id="hud-level-num">1</span>/12</span>
+                    </button>
+                    <div class="hidden sm:block bg-[#2b1205]/80 px-3 py-1.5 rounded-lg border border-[#4a2511]">
+                        <span id="hud-level-title" class="text-xs sm:text-sm font-bold text-[#e8b87d]">Trust Issues</span>
+                    </div>
+                </div>
+                <div id="taunt-banner" class="hidden md:flex items-center px-3 py-1 bg-[#2b1205]/85 text-[#f7dcb4] rounded-full text-xs font-semibold border border-[#8c4a27]">
+                    <span id="hud-taunt-text">Just walk to the door. Easy!</span>
+                </div>
+                <div class="flex items-center gap-2 pointer-events-auto">
+                    <div class="px-3 py-1.5 bg-[#2b1205]/90 text-[#ff6b6b] border border-[#4a2511] rounded-lg flex items-center gap-1.5 text-xs sm:text-sm font-bold shadow">
+                        <span>💀</span>
+                        <span id="hud-deaths">0</span>
+                    </div>
+                    <button id="btn-restart" title="Restart (R)" class="px-2.5 py-1.5 bg-[#4a2511] hover:bg-[#5e3017] text-[#f7dcb4] border-2 border-[#2b1205] rounded-lg text-xs font-bold">↻</button>
+                    <button id="btn-sound" title="Sound" class="px-2.5 py-1.5 bg-[#4a2511] hover:bg-[#5e3017] text-[#f7dcb4] border-2 border-[#2b1205] rounded-lg text-xs font-bold" id="soundLabel">🔊</button>
+                </div>
+            </div>
+            <div id="touch-controls" class="absolute bottom-3 left-3 right-3 flex justify-between items-end pointer-events-none sm:opacity-80">
+                <div class="flex gap-3 pointer-events-auto">
+                    <button id="touch-left" class="touch-btn w-14 h-14 sm:w-16 sm:h-16 rounded-2xl flex items-center justify-center shadow-lg text-2xl font-bold">◀</button>
+                    <button id="touch-right" class="touch-btn w-14 h-14 sm:w-16 sm:h-16 rounded-2xl flex items-center justify-center shadow-lg text-2xl font-bold">▶</button>
+                </div>
+                <div class="pointer-events-auto">
+                    <button id="touch-jump" class="touch-btn w-16 h-16 sm:w-20 sm:h-20 rounded-full flex items-center justify-center shadow-lg font-bold text-xl">▲</button>
+                </div>
+            </div>
+            <div id="start-screen" class="absolute inset-0 bg-[#2b1205]/90 backdrop-blur-sm flex flex-col items-center justify-center p-6 text-center z-30">
+                <h1 class="pixel-font text-3xl sm:text-5xl text-[#e8b87d] mb-4">LEVEL DEVIL</h1>
+                <p class="text-sm sm:text-base text-[#f7dcb4]/90 max-w-md mb-8">Reach the wooden door at the end of each stage. Nothing bad will happen. Probably.</p>
+                <button id="btn-play" class="px-8 py-4 bg-[#e8b87d] hover:bg-[#f5cb93] text-[#2b1205] pixel-font text-sm sm:text-base rounded-xl shadow-[0_6px_0_#8c4a27] transition">PLAY NOW</button>
+            </div>
+            <div id="level-modal" class="hidden absolute inset-0 bg-[#1f0e06]/95 backdrop-blur-md flex flex-col p-4 sm:p-6 z-40">
+                <div class="flex items-center justify-between pb-4 border-b border-[#4a2511]">
+                    <h2 class="pixel-font text-base sm:text-xl text-[#e8b87d]">SELECT STAGE</h2>
+                    <button id="btn-close-modal" class="px-3 py-1.5 bg-[#4a2511] text-[#f7dcb4] rounded-lg font-bold">✕</button>
+                </div>
+                <div id="level-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3 overflow-y-auto py-4 flex-1"></div>
+            </div>
+            <div id="victory-screen" class="hidden absolute inset-0 bg-[#2b1205]/95 backdrop-blur-md flex flex-col items-center justify-center p-6 text-center z-40">
+                <div class="text-5xl mb-3">👑</div>
+                <h2 class="pixel-font text-2xl sm:text-4xl text-[#e8b87d] mb-3">DEVIL DEFEATED!</h2>
+                <p class="text-sm sm:text-base text-[#f7dcb4] mb-6">Deaths: <span id="final-deaths" class="text-[#ff6b6b] font-extrabold">0</span></p>
+                <button id="btn-play-again" class="px-6 py-3 bg-[#e8b87d] text-[#2b1205] pixel-font text-xs sm:text-sm rounded-xl">PLAY AGAIN</button>
+            </div>
+        </div>
+    </div>
+    <script>
+        class SoundFX {
+            constructor() { this.ctx = null; this.muted = false; }
+            init() {
+                if (!this.ctx) { const AC = window.AudioContext || window.webkitAudioContext; if (AC) this.ctx = new AC(); }
+                if (this.ctx && this.ctx.state === 'suspended') this.ctx.resume();
+            }
+            playTone(f1, f2, dur, type = 'square', g = 0.12) {
+                if (this.muted) return; this.init(); if (!this.ctx) return;
+                const now = this.ctx.currentTime, osc = this.ctx.createOscillator(), gain = this.ctx.createGain();
+                osc.type = type; osc.frequency.setValueAtTime(f1, now);
+                if (f2 !== f1) osc.frequency.exponentialRampToValueAtTime(Math.max(20, f2), now + dur);
+                gain.gain.setValueAtTime(g, now); gain.gain.exponentialRampToValueAtTime(0.001, now + dur);
+                osc.connect(gain); gain.connect(this.ctx.destination); osc.start(now); osc.stop(now + dur);
+            }
+            jump() { this.playTone(220, 520, 0.14, 'square', 0.1); }
+            spring() { this.playTone(180, 780, 0.25, 'triangle', 0.18); }
+            trap() { this.playTone(140, 90, 0.12, 'sawtooth', 0.12); }
+            crumble() { this.playTone(110, 45, 0.18, 'sawtooth', 0.14); }
+            glitch() { this.playTone(600, 180, 0.15, 'square', 0.12); setTimeout(() => this.playTone(250, 680, 0.15, 'sawtooth', 0.12), 70); }
+            death() { this.playTone(240, 45, 0.32, 'sawtooth', 0.2); }
+            win() { [330, 440, 554.37, 659.25].forEach((n, i) => setTimeout(() => this.playTone(n, n * 1.02, 0.16, 'square', 0.12), i * 75)); }
+        }
+        const sfx = new SoundFX();
+        const canvas = document.getElementById('gameCanvas'), ctx = canvas.getContext('2d');
+        const LOGICAL_W = 960, LOGICAL_H = 540;
+        const COLORS = { bg: '#e8b87d', bgAccent: '#dfa968', solid: '#4a2511', hazard: '#2b1205', player: '#1c0b04', doorFrame: '#2b1205', doorInner: '#8c4a27', doorKnob: '#f7dcb4', spring: '#d9483b' };
+        let saveData = { unlockedLevel: 1, totalDeaths: 0, completedLevels: [] };
+        const keys = { left: false, right: false, up: false };
+        let currentLevelIndex = 0, gameState = 'START', stateTimer = 0, screenShake = 0, particles = [], floatingTexts = [];
+        const player = { x: 80, y: 300, w: 26, h: 34, vx: 0, vy: 0, speed: 310, jumpForce: 640, gravity: 1680, gravityDir: 1, grounded: false, coyoteTimer: 0, jumpBufferTimer: 0, facing: 1, animTimer: 0, controlsInverted: false };
+        let levelEntities = { platforms: [], spikes: [], springs: [], saws: [], doors: [], customUpdate: null };
+
+        const LEVELS = [
+            { id: 1, name: "Trust Issues", taunt: "Just walk straight to the door. Easy!", spawn: { x: 80, y: 360 }, build(env) {
+                env.platforms.push({ x: 0, y: 400, w: 460, h: 140, type: 'solid' }, { id: 'trapFloor', x: 460, y: 400, w: 170, h: 140, type: 'solid', vy: 0, triggered: false }, { x: 630, y: 400, w: 330, h: 140, type: 'solid' }, { x: -40, y: 0, w: 40, h: 540, type: 'solid' }, { x: 960, y: 0, w: 40, h: 540, type: 'solid' });
+                env.doors.push({ x: 820, y: 332, w: 44, h: 68, isReal: true });
+                env.customUpdate = () => { const tf = env.platforms.find(p => p.id === 'trapFloor'); if (tf && !tf.triggered && player.x + player.w > 475) { tf.triggered = true; tf.vy = 950; sfx.trap(); spawnFloatingText("WHOOPS!", 545, 370); } };
+            }},
+            { id: 2, name: "Watch Your Step", taunt: "Flat floor. Literally free.", spawn: { x: 80, y: 360 }, build(env) {
+                env.platforms.push({ x: 0, y: 400, w: 960, h: 140, type: 'solid' }, { x: -40, y: 0, w: 40, h: 540, type: 'solid' }, { x: 960, y: 0, w: 40, h: 540, type: 'solid' });
+                env.spikes.push({ x: 310, y: 404, targetY: 374, w: 90, h: 26, dir: 'up', popped: false }, { x: 600, y: 404, targetY: 374, w: 90, h: 26, dir: 'up', popped: false });
+                env.doors.push({ x: 840, y: 332, w: 44, h: 68, isReal: true });
+                env.customUpdate = (dt) => env.spikes.forEach(s => { if (!s.popped && Math.abs((player.x + player.w/2) - (s.x + s.w/2)) < 95) { s.popped = true; sfx.trap(); } if (s.popped && s.y > s.targetY) s.y = Math.max(s.targetY, s.y - 340 * dt); });
+            }},
+            { id: 3, name: "Personal Space", taunt: "The door is right there!", spawn: { x: 90, y: 360 }, build(env) {
+                env.platforms.push({ x: 0, y: 400, w: 960, h: 140, type: 'solid' }, { x: -40, y: 0, w: 40, h: 540, type: 'solid' }, { x: 960, y: 0, w: 40, h: 540, type: 'solid' });
+                env.doors.push({ x: 760, y: 332, w: 44, h: 68, isReal: true, dodges: 0 });
+                env.customUpdate = (dt) => {
+                    const d = env.doors[0];
+                    if (Math.abs(player.x - d.x) < 110 && d.dodges === 0) { d.dodges = 1; d.targetX = 140; sfx.trap(); spawnFloatingText("TOO SLOW!", 760, 300); }
+                    else if (Math.abs(player.x - d.x) < 105 && d.dodges === 1) { d.dodges = 2; d.targetX = 830; sfx.trap(); spawnFloatingText("OVER HERE!", 160, 300); }
+                    if (d.targetX !== undefined) d.x += (d.targetX - d.x) * Math.min(1, dt * 14);
+                };
+            }},
+            { id: 4, name: "Ceiling Drop", taunt: "Watch above!", spawn: { x: 80, y: 360 }, build(env) {
+                env.platforms.push({ x: 0, y: 400, w: 960, h: 140, type: 'solid' }, { x: -40, y: 0, w: 40, h: 540, type: 'solid' }, { x: 960, y: 0, w: 40, h: 540, type: 'solid' }, { x: 0, y: 0, w: 320, h: 110, type: 'solid' }, { id: 'crusher', x: 320, y: 0, w: 280, h: 110, type: 'solid', state: 'idle', timer: 0 }, { x: 600, y: 0, w: 360, h: 110, type: 'solid' });
+                env.doors.push({ x: 830, y: 332, w: 44, h: 68, isReal: true });
+                env.customUpdate = (dt) => {
+                    const c = env.platforms.find(p => p.id === 'crusher'); if (!c) return;
+                    if (c.state === 'idle' && player.x + player.w > 340) { c.state = 'falling'; sfx.trap(); }
+                    if (c.state === 'falling') { c.y += 980 * dt; if (rectsOverlap(player, c)) killPlayer("CRUSHED!"); if (c.y + c.h >= 400) { c.y = 400 - c.h; c.state = 'rising'; screenShake = 8; sfx.crumble(); } }
+                    else if (c.state === 'rising') { c.timer += dt; if (c.timer > 0.6) { c.y -= 260 * dt; if (c.y <= 0) { c.y = 0; c.state = 'done'; } } }
+                };
+            }},
+            { id: 5, name: "Moving Pit", taunt: "One simple jump!", spawn: { x: 80, y: 360 }, build(env) {
+                env.platforms.push({ x: 0, y: 400, w: 340, h: 140, type: 'solid' }, { id: 'rightFloor', x: 470, y: 400, w: 490, h: 140, type: 'solid', shifted: false }, { x: -40, y: 0, w: 40, h: 540, type: 'solid' }, { x: 960, y: 0, w: 40, h: 540, type: 'solid' });
+                env.doors.push({ x: 830, y: 332, w: 44, h: 68, isReal: true });
+                env.customUpdate = (dt) => {
+                    const rf = env.platforms.find(p => p.id === 'rightFloor');
+                    if (rf && !rf.shifted && player.x > 330 && !player.grounded) { rf.shifted = true; rf.targetX = 585; sfx.trap(); spawnFloatingText("NOPE!", 480, 360); }
+                    if (rf && rf.targetX !== undefined) rf.x += (rf.targetX - rf.x) * Math.min(1, dt * 15);
+                };
+            }},
+            { id: 6, name: "Fake Safe Zone", taunt: "Floors crumble, spikes don't always bite!", spawn: { x: 70, y: 340 }, build(env) {
+                env.platforms.push({ x: 0, y: 380, w: 220, h: 160, type: 'solid' }, { x: 260, y: 380, w: 120, h: 28, type: 'crumble', timer: 0, triggered: false }, { x: 420, y: 340, w: 120, h: 28, type: 'crumble', timer: 0, triggered: false }, { x: 580, y: 300, w: 120, h: 28, type: 'crumble', timer: 0, triggered: false }, { x: 740, y: 300, w: 220, h: 240, type: 'solid' });
+                env.spikes.push({ x: 760, y: 274, w: 60, h: 26, dir: 'up', fake: true });
+                env.doors.push({ x: 860, y: 232, w: 44, h: 68, isReal: true });
+            }},
+            { id: 7, name: "Brain Freeze", taunt: "Left is left... until it isn't!", spawn: { x: 70, y: 360 }, build(env) {
+                env.platforms.push({ x: 0, y: 400, w: 290, h: 140, type: 'solid' }, { x: 380, y: 350, w: 200, h: 190, type: 'solid' }, { x: 670, y: 300, w: 290, h: 240, type: 'solid' }, { x: -40, y: 0, w: 40, h: 540, type: 'solid' }, { x: 960, y: 0, w: 40, h: 540, type: 'solid' });
+                env.doors.push({ x: 860, y: 232, w: 44, h: 68, isReal: true });
+                env.customUpdate = () => { if (player.x > 410 && !player.controlsInverted) { player.controlsInverted = true; sfx.glitch(); spawnFloatingText("INVERTED!", 480, 260); } };
+            }},
+            { id: 8, name: "Spring Trap", taunt: "Helpful bounce pad?", spawn: { x: 70, y: 360 }, build(env) {
+                env.platforms.push({ x: 0, y: 400, w: 480, h: 140, type: 'solid' }, { x: 540, y: 250, w: 420, h: 290, type: 'solid' }, { x: 250, y: 0, w: 320, h: 50, type: 'solid' });
+                env.spikes.push({ x: 260, y: 50, w: 300, h: 26, dir: 'down' });
+                env.springs.push({ x: 370, y: 386, w: 48, h: 14, power: 1180 });
+                env.doors.push({ x: 840, y: 182, w: 44, h: 68, isReal: true });
+            }},
+            { id: 9, name: "Gravity Flip", taunt: "Up we go!", spawn: { x: 70, y: 360 }, build(env) {
+                env.platforms.push({ x: 0, y: 400, w: 520, h: 140, type: 'solid' }, { x: 260, y: 0, w: 700, h: 90, type: 'solid' }, { x: 960, y: 0, w: 40, h: 540, type: 'solid' }, { x: -40, y: 0, w: 40, h: 540, type: 'solid' });
+                env.spikes.push({ x: 430, y: 374, w: 90, h: 26, dir: 'up' });
+                env.doors.push({ x: 840, y: 90, w: 44, h: 68, isReal: true, upsideDown: true });
+                env.customUpdate = () => { if (player.x > 310 && player.gravityDir === 1) { player.gravityDir = -1; player.grounded = false; sfx.glitch(); spawnFloatingText("GRAVITY FLIPPED!", 400, 240); } };
+            }},
+            { id: 10, name: "Saw Chase", taunt: "Run!", spawn: { x: 130, y: 360 }, build(env) {
+                env.platforms.push({ x: 0, y: 400, w: 960, h: 140, type: 'solid' }, { x: -40, y: 0, w: 40, h: 540, type: 'solid' }, { x: 960, y: 0, w: 40, h: 540, type: 'solid' }, { x: 350, y: 345, w: 55, h: 55, type: 'solid' }, { x: 610, y: 330, w: 55, h: 70, type: 'solid' });
+                env.saws.push({ x: -70, y: 355, r: 52, vx: 0, angle: 0, active: false });
+                env.doors.push({ x: 865, y: 332, w: 44, h: 68, isReal: true });
+                env.customUpdate = (dt) => { const saw = env.saws[0]; if (!saw.active && player.x > 165) { saw.active = true; saw.vx = 285; sfx.trap(); } if (saw.active) { saw.x += saw.vx * dt; saw.angle += 12 * dt; } };
+            }},
+            { id: 11, name: "Twin Doors", taunt: "Check behind you!", spawn: { x: 80, y: 360 }, build(env) {
+                env.platforms.push({ x: 0, y: 400, w: 960, h: 140, type: 'solid' }, { x: -40, y: 0, w: 40, h: 540, type: 'solid' }, { x: 960, y: 0, w: 40, h: 540, type: 'solid' }, { x: 370, y: 270, w: 200, h: 25, type: 'solid' }, { x: 0, y: 280, w: 65, h: 120, type: 'fakeSolid' });
+                env.doors.push({ x: 448, y: 202, w: 44, h: 68, isReal: false }, { x: 830, y: 332, w: 44, h: 68, isReal: false }, { x: 10, y: 332, w: 44, h: 68, isReal: true });
+            }},
+            { id: 12, name: "The Devil's Finale", taunt: "Final stage!", spawn: { x: 65, y: 360 }, build(env) {
+                env.platforms.push({ x: 0, y: 400, w: 270, h: 140, type: 'solid' }, { x: 330, y: 370, w: 100, h: 26, type: 'crumble', timer: 0, triggered: false }, { x: 490, y: 340, w: 160, h: 200, type: 'solid' }, { x: 480, y: 0, w: 480, h: 80, type: 'solid' }, { x: 960, y: 0, w: 40, h: 540, type: 'solid' }, { x: -40, y: 0, w: 40, h: 540, type: 'solid' });
+                env.spikes.push({ x: 175, y: 404, targetY: 374, w: 65, h: 26, dir: 'up', popped: false }, { x: 670, y: 80, w: 65, h: 26, dir: 'down' });
+                env.doors.push({ x: 860, y: 80, w: 44, h: 68, isReal: true, upsideDown: true, dodged: false });
+                env.customUpdate = (dt) => {
+                    const s1 = env.spikes[0]; if (!s1.popped && player.x > 130) { s1.popped = true; sfx.trap(); } if (s1.popped && s1.y > s1.targetY) s1.y = Math.max(s1.targetY, s1.y - 350 * dt);
+                    if (player.x > 540 && player.gravityDir === 1) { player.gravityDir = -1; player.grounded = false; sfx.glitch(); }
+                    const d = env.doors[0]; if (!d.dodged && Math.abs(player.x - d.x) < 95 && player.gravityDir === -1) { d.dodged = true; d.targetX = 760; sfx.trap(); } if (d.targetX !== undefined) d.x += (d.targetX - d.x) * Math.min(1, dt * 14);
+                };
+            }}
+        ];
+
+        function rectsOverlap(a, b) { return a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.y + b.h && a.y + a.h > b.y; }
+        function circleRectOverlap(c, r) { const cx = Math.max(r.x, Math.min(c.x, r.x + r.w)), cy = Math.max(r.y, Math.min(c.y, r.y + r.h)), dx = c.x - cx, dy = c.y - cy; return (dx * dx + dy * dy) < (c.r * c.r * 0.78); }
+        function spawnFloatingText(text, x, y) { floatingTexts.push({ text, x, y, vy: -45, life: 1.1, maxLife: 1.1 }); }
+        function spawnDeathParticles(x, y) { for (let i = 0; i < 24; i++) { const a = Math.random() * Math.PI * 2, sp = 120 + Math.random() * 340; particles.push({ x, y, vx: Math.cos(a)*sp, vy: Math.sin(a)*sp - 120, size: 6, color: i % 3 === 0 ? '#ff4d4d' : '#1c0b04', life: 0.5 }); } }
+
+        function loadLevel(index) {
+            currentLevelIndex = Math.max(0, Math.min(LEVELS.length - 1, index));
+            const lvl = LEVELS[currentLevelIndex];
+            player.x = lvl.spawn.x; player.y = lvl.spawn.y; player.vx = 0; player.vy = 0; player.gravityDir = 1; player.grounded = false; player.controlsInverted = false;
+            levelEntities = { platforms: [], spikes: [], springs: [], saws: [], doors: [], customUpdate: null };
+            floatingTexts = []; lvl.build(levelEntities);
+            document.getElementById('hud-level-num').textContent = lvl.id;
+            document.getElementById('hud-level-title').textContent = lvl.name;
+            document.getElementById('hud-taunt-text').textContent = lvl.taunt;
+            document.getElementById('hud-deaths').textContent = saveData.totalDeaths;
+            gameState = 'PLAYING';
+        }
+
+        function killPlayer(reason = "OOF!") {
+            if (gameState !== 'PLAYING') return;
+            gameState = 'DEAD'; stateTimer = 0.42; screenShake = 10; sfx.death();
+            saveData.totalDeaths++; document.getElementById('hud-deaths').textContent = saveData.totalDeaths;
+            spawnDeathParticles(player.x + player.w/2, player.y + player.h/2); spawnFloatingText(reason, player.x + player.w/2, player.y - 10);
+        }
+
+        function completeLevel() {
+            if (gameState !== 'PLAYING') return;
+            gameState = 'WIN_TRANSITION'; stateTimer = 0.45; sfx.win();
+            const id = LEVELS[currentLevelIndex].id;
+            if (!saveData.completedLevels.includes(id)) saveData.completedLevels.push(id);
+            if (id + 1 > saveData.unlockedLevel) saveData.unlockedLevel = Math.min(LEVELS.length, id + 1);
+            renderLevelGrid();
+        }
+
+        function update(dt) {
+            for (let i = particles.length - 1; i >= 0; i--) { const p = particles[i]; p.x += p.vx * dt; p.y += p.vy * dt; p.vy += 900 * dt; p.life -= dt; if (p.life <= 0) particles.splice(i, 1); }
+            for (let i = floatingTexts.length - 1; i >= 0; i--) { const f = floatingTexts[i]; f.y += f.vy * dt; f.life -= dt; if (f.life <= 0) floatingTexts.splice(i, 1); }
+            if (screenShake > 0) screenShake = Math.max(0, screenShake - 35 * dt);
+            if (gameState === 'DEAD') { stateTimer -= dt; if (stateTimer <= 0) loadLevel(currentLevelIndex); return; }
+            if (gameState === 'WIN_TRANSITION') {
+                stateTimer -= dt;
+                if (stateTimer <= 0) {
+                    if (currentLevelIndex + 1 < LEVELS.length) loadLevel(currentLevelIndex + 1);
+                    else { gameState = 'VICTORY'; document.getElementById('final-deaths').textContent = saveData.totalDeaths; document.getElementById('victory-screen').classList.remove('hidden'); }
+                }
+                return;
+            }
+            if (gameState !== 'PLAYING') return;
+            if (levelEntities.customUpdate) levelEntities.customUpdate(dt);
+            levelEntities.platforms.forEach(p => { if (p.vy) p.y += p.vy * dt; if (p.type === 'crumble' && p.triggered) { p.timer += dt; if (p.timer > 0.22) { p.y += 750 * dt; p.falling = true; } } });
+            let moveDir = (keys.left ? -1 : 0) + (keys.right ? 1 : 0);
+            if (player.controlsInverted) moveDir *= -1;
+            player.vx = moveDir * player.speed;
+            if (moveDir !== 0) { player.facing = moveDir; player.animTimer += dt * 14; }
+            if (player.grounded) player.coyoteTimer = 0.09; else player.coyoteTimer = Math.max(0, player.coyoteTimer - dt);
+            if (player.jumpBufferTimer > 0) player.jumpBufferTimer = Math.max(0, player.jumpBufferTimer - dt);
+            if (player.jumpBufferTimer > 0 && player.coyoteTimer > 0) { player.vy = -player.jumpForce * player.gravityDir; player.grounded = false; player.coyoteTimer = 0; player.jumpBufferTimer = 0; sfx.jump(); }
+            player.vy += player.gravity * player.gravityDir * dt;
+            player.x += player.vx * dt;
+            for (const p of levelEntities.platforms) { if (p.type !== 'fakeSolid' && !p.falling && rectsOverlap(player, p)) { if (player.vx > 0) player.x = p.x - player.w; else if (player.vx < 0) player.x = p.x + p.w; } }
+            player.y += player.vy * dt; player.grounded = false;
+            for (const p of levelEntities.platforms) {
+                if (p.type !== 'fakeSolid' && !p.falling && rectsOverlap(player, p)) {
+                    if (player.vy > 0) { player.y = p.y - player.h; player.vy = 0; if (player.gravityDir === 1) { player.grounded = true; if (p.type === 'crumble' && !p.triggered) { p.triggered = true; sfx.crumble(); } } }
+                    else if (player.vy < 0) { player.y = p.y + p.h; player.vy = 0; if (player.gravityDir === -1) player.grounded = true; }
+                }
+            }
+            if (player.y > LOGICAL_H + 40 || player.y + player.h < -60) { killPlayer("OOF!"); return; }
+            for (const sp of levelEntities.springs) { if (rectsOverlap(player, sp)) { player.vy = -sp.power * player.gravityDir; player.grounded = false; sfx.spring(); } }
+            const hb = { x: player.x + 4, y: player.y + 4, w: player.w - 8, h: player.h - 8 };
+            for (const s of levelEntities.spikes) { if (!s.fake && rectsOverlap(hb, s)) { killPlayer("SPIKES!"); return; } }
+            for (const saw of levelEntities.saws) { if (circleRectOverlap(saw, hb)) { killPlayer("SAW!"); return; } }
+            for (const d of levelEntities.doors) { if (rectsOverlap(player, d)) { if (d.isReal) { completeLevel(); return; } else if (!d.triggeredFake) { d.triggeredFake = true; killPlayer("FAKE DOOR!"); return; } } }
+        }
+
+        function render() {
+            ctx.save();
+            if (screenShake > 0) ctx.translate((Math.random() - 0.5) * screenShake * 2, (Math.random() - 0.5) * screenShake * 2);
+            ctx.fillStyle = COLORS.bg; ctx.fillRect(0, 0, LOGICAL_W, LOGICAL_H);
+            ctx.fillStyle = COLORS.bgAccent; ctx.fillRect(60, 120, 120, 180); ctx.fillRect(760, 150, 140, 160);
+            for (const d of levelEntities.doors) {
+                ctx.save();
+                if (d.upsideDown) { ctx.translate(d.x + d.w/2, d.y + d.h/2); ctx.scale(1, -1); ctx.translate(-(d.x + d.w/2), -(d.y + d.h/2)); }
+                ctx.fillStyle = COLORS.doorFrame; ctx.fillRect(d.x, d.y, d.w, d.h);
+                ctx.fillStyle = COLORS.doorInner; ctx.fillRect(d.x + 5, d.y + 5, d.w - 10, d.h - 5);
+                ctx.fillStyle = COLORS.doorKnob; ctx.beginPath(); ctx.arc(d.x + d.w - 11, d.y + d.h * 0.54, 3.5, 0, Math.PI * 2); ctx.fill();
+                ctx.restore();
+            }
+            for (const s of levelEntities.spikes) {
+                const count = Math.max(1, Math.floor(s.w / 18)), aw = s.w / count;
+                ctx.fillStyle = s.fake ? '#5c3119' : COLORS.hazard;
+                for (let i = 0; i < count; i++) {
+                    const sx = s.x + i * aw; ctx.beginPath();
+                    if (s.dir === 'up') { ctx.moveTo(sx, s.y + s.h); ctx.lineTo(sx + aw/2, s.y); ctx.lineTo(sx + aw, s.y + s.h); }
+                    else { ctx.moveTo(sx, s.y); ctx.lineTo(sx + aw/2, s.y + s.h); ctx.lineTo(sx + aw, s.y); }
+                    ctx.closePath(); ctx.fill();
+                }
+            }
+            for (const sp of levelEntities.springs) { ctx.fillStyle = COLORS.spring; ctx.fillRect(sp.x, sp.y, sp.w, sp.h); }
+            for (const p of levelEntities.platforms) { ctx.fillStyle = p.type === 'fakeSolid' ? '#522a14' : COLORS.solid; ctx.fillRect(p.x, p.y, p.w, p.h); }
+            for (const saw of levelEntities.saws) { ctx.save(); ctx.translate(saw.x, saw.y); ctx.rotate(saw.angle); ctx.fillStyle = '#2b1205'; ctx.beginPath(); ctx.arc(0, 0, saw.r, 0, Math.PI * 2); ctx.fill(); ctx.fillStyle = '#e8b87d'; ctx.beginPath(); ctx.arc(0, 0, saw.r * 0.25, 0, Math.PI * 2); ctx.fill(); ctx.restore(); }
+            if (gameState !== 'DEAD') {
+                ctx.fillStyle = COLORS.player; ctx.fillRect(player.x, player.y, player.w, player.h);
+                ctx.fillStyle = '#fff'; ctx.fillRect(player.x + 6 + player.facing * 3, player.y + 8, 4, 5); ctx.fillRect(player.x + 15 + player.facing * 3, player.y + 8, 4, 5);
+            }
+            for (const pt of particles) { ctx.fillStyle = pt.color; ctx.fillRect(pt.x, pt.y, pt.size, pt.size); }
+            for (const f of floatingTexts) { ctx.font = '800 16px "Rubik", sans-serif'; ctx.textAlign = 'center'; ctx.fillStyle = '#fff5e4'; ctx.fillText(f.text, f.x, f.y); }
+            ctx.restore();
+        }
+
+        let lastTime = performance.now();
+        function gameLoop(now) { const dt = Math.min(0.05, (now - lastTime) / 1000); lastTime = now; update(dt); render(); requestAnimationFrame(gameLoop); }
+        window.addEventListener('keydown', (e) => {
+            if (['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'Space'].includes(e.code)) e.preventDefault();
+            if (e.code === 'ArrowLeft' || e.code === 'KeyA') keys.left = true;
+            if (e.code === 'ArrowRight' || e.code === 'KeyD') keys.right = true;
+            if (e.code === 'ArrowUp' || e.code === 'KeyW' || e.code === 'Space') { if (!keys.up) player.jumpBufferTimer = 0.12; keys.up = true; }
+            if (e.code === 'KeyR' && gameState === 'PLAYING') loadLevel(currentLevelIndex);
+        });
+        window.addEventListener('keyup', (e) => {
+            if (e.code === 'ArrowLeft' || e.code === 'KeyA') keys.left = false;
+            if (e.code === 'ArrowRight' || e.code === 'KeyD') keys.right = false;
+            if (e.code === 'ArrowUp' || e.code === 'KeyW' || e.code === 'Space') keys.up = false;
+        });
+        function bindT(id, p, r) { const el = document.getElementById(id); if (!el) return; el.addEventListener('touchstart', e => { e.preventDefault(); p(); }, { passive: false }); el.addEventListener('touchend', e => { e.preventDefault(); r(); }, { passive: false }); el.addEventListener('mousedown', p); el.addEventListener('mouseup', r); }
+        bindT('touch-left', () => keys.left = true, () => keys.left = false);
+        bindT('touch-right', () => keys.right = true, () => keys.right = false);
+        bindT('touch-jump', () => { player.jumpBufferTimer = 0.12; keys.up = true; }, () => keys.up = false);
+        document.getElementById('btn-play').addEventListener('click', () => { sfx.init(); document.getElementById('start-screen').classList.add('hidden'); loadLevel(0); });
+        document.getElementById('btn-restart').addEventListener('click', () => loadLevel(currentLevelIndex));
+        document.getElementById('btn-sound').addEventListener('click', (e) => { sfx.muted = !sfx.muted; e.target.textContent = sfx.muted ? '🔇' : '🔊'; });
+        document.getElementById('btn-levels').addEventListener('click', () => { renderLevelGrid(); document.getElementById('level-modal').classList.remove('hidden'); });
+        document.getElementById('btn-close-modal').addEventListener('click', () => document.getElementById('level-modal').classList.add('hidden'));
+        document.getElementById('btn-play-again').addEventListener('click', () => { document.getElementById('victory-screen').classList.add('hidden'); loadLevel(0); });
+        function renderLevelGrid() {
+            const g = document.getElementById('level-grid'); g.innerHTML = '';
+            LEVELS.forEach((l, idx) => {
+                const b = document.createElement('button');
+                b.className = 'p-3 rounded-xl bg-[#3b1c0c] border-2 border-[#8c4a27] text-[#f7dcb4] text-left font-bold text-xs';
+                b.textContent = '#' + l.id + ' ' + l.name;
+                b.onclick = () => { document.getElementById('start-screen').classList.add('hidden'); document.getElementById('level-modal').classList.add('hidden'); loadLevel(idx); };
+                g.appendChild(b);
+            });
+        }
+        window.onload = () => { renderLevelGrid(); LEVELS[0].build(levelEntities); requestAnimationFrame(gameLoop); };
+    <\/script>
+</body>
+</html>`;
+
+        // Game 2 HTML (Arrow Puzzle)
+        const ARROW_PUZZLE_HTML = `<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrow Puzzle</title>
+    <style>
+        :root { --bg-color: #0f172a; --board-bg: #1e293b; --text-color: #f8fafc; --accent: #38bdf8; --danger: #ef4444; }
+        * { box-sizing: border-box; margin: 0; padding: 0; user-select: none; -webkit-tap-highlight-color: transparent; }
+        body { font-family: 'Segoe UI', system-ui, sans-serif; background: var(--bg-color); color: var(--text-color); display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; }
+        .game-container { width: 100%; max-width: 440px; padding: 18px; display: flex; flex-direction: column; align-items: center; gap: 16px; }
+        .header { width: 100%; display: flex; justify-content: space-between; background: var(--board-bg); padding: 14px 18px; border-radius: 16px; }
+        .stat-box { display: flex; flex-direction: column; align-items: center; }
+        .stat-label { font-size: 0.72rem; text-transform: uppercase; color: #94a3b8; }
+        .stat-value { font-size: 1.35rem; font-weight: 700; color: var(--accent); }
+        .stat-value.low { color: var(--danger); }
+        .board-wrapper { position: relative; width: 100%; aspect-ratio: 1 / 1; background: var(--board-bg); border-radius: 20px; padding: 14px; overflow: hidden; }
+        .grid-bg { width: 100%; height: 100%; display: grid; gap: 8px; }
+        .grid-cell { background: rgba(51, 65, 85, 0.45); border-radius: 12px; }
+        .tiles-layer { position: absolute; top: 14px; left: 14px; right: 14px; bottom: 14px; pointer-events: none; }
+        .arrow-tile { position: absolute; border-radius: 12px; display: flex; align-items: center; justify-content: center; cursor: pointer; pointer-events: auto; transition: transform 0.3s ease, opacity 0.25s ease; box-shadow: 0 4px 0 rgba(0, 0, 0, 0.25); }
+        .arrow-tile svg { width: 55%; height: 55%; fill: #ffffff; }
+        .controls { display: flex; gap: 10px; width: 100%; }
+        button { flex: 1; padding: 12px; border: none; border-radius: 12px; font-size: 0.95rem; font-weight: 600; cursor: pointer; background: var(--board-bg); color: var(--text-color); }
+        button.primary { background: var(--accent); color: #0f172a; }
+        .shake { animation: shake 0.28s ease-in-out; }
+        @keyframes shake { 0%, 100% { transform: translate(0, 0); } 25% { transform: translate(-6px, 0); } 75% { transform: translate(6px, 0); } }
+        .modal { position: fixed; inset: 0; background: rgba(15, 23, 42, 0.85); display: none; align-items: center; justify-content: center; z-index: 100; }
+        .modal.active { display: flex; }
+        .modal-content { background: var(--board-bg); padding: 26px; border-radius: 22px; text-align: center; max-width: 320px; width: 90%; }
+        .modal h2 { font-size: 1.6rem; margin-bottom: 8px; }
+        .modal p { color: #94a3b8; margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+<div class="game-container">
+    <div class="header">
+        <div class="stat-box"><span class="stat-label">Level</span><span class="stat-value" id="levelDisplay">1</span></div>
+        <div class="stat-box"><span class="stat-label">Left</span><span class="stat-value" id="arrowsLeftDisplay">0</span></div>
+        <div class="stat-box"><span class="stat-label">Moves</span><span class="stat-value" id="movesDisplay">10</span></div>
+    </div>
+    <div class="board-wrapper">
+        <div class="grid-bg" id="gridBg"></div>
+        <div class="tiles-layer" id="tilesLayer"></div>
+    </div>
+    <div class="controls">
+        <button id="restartBtn">🔄 Restart</button>
+        <button id="hintBtn">💡 Hint</button>
+        <button id="soundBtn">🔊 Sound</button>
+    </div>
+</div>
+<div class="modal" id="gameModal">
+    <div class="modal-content">
+        <h2 id="modalTitle">Cleared! 🎉</h2>
+        <p id="modalMessage">शानदार!</p>
+        <button class="primary" id="modalActionBtn" style="width:100%;">Next Level ➔</button>
+    </div>
+</div>
+<script>
+    class SoundFX {
+        constructor() { this.enabled = true; this.ctx = null; }
+        init() { if (!this.ctx) this.ctx = new (window.AudioContext || window.webkitAudioContext)(); }
+        tone(f1, f2, t = 'sine') {
+            if (!this.enabled) return; this.init();
+            const o = this.ctx.createOscillator(), g = this.ctx.createGain();
+            o.type = t; o.frequency.setValueAtTime(f1, this.ctx.currentTime); o.frequency.exponentialRampToValueAtTime(f2, this.ctx.currentTime + 0.14);
+            g.gain.setValueAtTime(0.18, this.ctx.currentTime); g.gain.exponentialRampToValueAtTime(0.01, this.ctx.currentTime + 0.14);
+            o.connect(g); g.connect(this.ctx.destination); o.start(); o.stop(this.ctx.currentTime + 0.14);
+        }
+        playSlide() { this.tone(300, 700, 'sine'); }
+        playBlocked() { this.tone(140, 70, 'triangle'); }
+        playWin() { [523, 659, 784, 1046].forEach((f, i) => setTimeout(() => this.tone(f, f * 1.05, 'sine'), i * 75)); }
+    }
+    const DIRS = [
+        { dr: -1, dc: 0, rot: 0, color: '#3b82f6' },
+        { dr: 0, dc: 1, rot: 90, color: '#10b981' },
+        { dr: 1, dc: 0, rot: 180, color: '#f59e0b' },
+        { dr: 0, dc: -1, rot: 270, color: '#ec4899' }
+    ];
+    const ARROW_SVG = '<svg viewBox="0 0 24 24"><path d="M12 4l-8 8h5v8h6v-8h5z"/></svg>';
+
+    class ArrowPuzzleGame {
+        constructor() {
+            this.sound = new SoundFX(); this.level = 1; this.gridSize = 3; this.grid = []; this.initialLevelState = []; this.movesLeft = 0; this.initialMoves = 0; this.isAnimating = false;
+            this.gridBg = document.getElementById('gridBg'); this.tilesLayer = document.getElementById('tilesLayer');
+            this.levelDisplay = document.getElementById('levelDisplay'); this.arrowsLeftDisplay = document.getElementById('arrowsLeftDisplay'); this.movesDisplay = document.getElementById('movesDisplay');
+            this.modal = document.getElementById('gameModal'); this.modalTitle = document.getElementById('modalTitle'); this.modalMessage = document.getElementById('modalMessage'); this.modalActionBtn = document.getElementById('modalActionBtn');
+            document.getElementById('restartBtn').onclick = () => this.restartLevel();
+            document.getElementById('hintBtn').onclick = () => this.showHint();
+            document.getElementById('soundBtn').onclick = (e) => { this.sound.enabled = !this.sound.enabled; e.target.textContent = this.sound.enabled ? '🔊 Sound' : '🔇 Muted'; };
+            window.onresize = () => this.renderTiles();
+            this.startLevel(1);
+        }
+        generateSolvableLevel(lvl) {
+            this.gridSize = lvl <= 2 ? 3 : lvl <= 6 ? 4 : 5;
+            const size = this.gridSize, target = Math.min(size * size - 1, Math.floor(size * size * 0.75) + (lvl % 3));
+            let board = Array.from({ length: size }, () => Array(size).fill(null)), placed = 0, tries = 0;
+            while (placed < target && tries < 500) {
+                tries++; const r = Math.floor(Math.random() * size), c = Math.floor(Math.random() * size);
+                if (board[r][c] !== null) continue;
+                for (let dir of [...DIRS].sort(() => Math.random() - 0.5)) {
+                    if (this.isPathClearOnBoard(board, r, c, dir)) { board[r][c] = { id: 't-' + r + '-' + c, r, c, dir }; placed++; break; }
+                }
+            }
+            if (placed < 3) return this.generateSolvableLevel(lvl);
+            this.initialLevelState = JSON.parse(JSON.stringify(board));
+            this.initialMoves = placed + Math.max(2, Math.floor(placed * 0.35));
+        }
+        isPathClearOnBoard(board, r, c, dir) {
+            let nr = r + dir.dr, nc = c + dir.dc;
+            while (nr >= 0 && nr < this.gridSize && nc >= 0 && nc < this.gridSize) { if (board[nr][nc] !== null) return false; nr += dir.dr; nc += dir.dc; }
+            return true;
+        }
+        startLevel(lvl) { this.level = lvl; this.generateSolvableLevel(lvl); this.restartLevel(); }
+        restartLevel() {
+            this.modal.classList.remove('active'); this.grid = JSON.parse(JSON.stringify(this.initialLevelState)); this.movesLeft = this.initialMoves; this.isAnimating = false;
+            this.gridBg.style.gridTemplateColumns = 'repeat(' + this.gridSize + ', 1fr)';
+            this.gridBg.style.gridTemplateRows = 'repeat(' + this.gridSize + ', 1fr)';
+            this.gridBg.innerHTML = '';
+            for (let i = 0; i < this.gridSize * this.gridSize; i++) { const d = document.createElement('div'); d.className = 'grid-cell'; this.gridBg.appendChild(d); }
+            this.renderTiles(); this.updateUI();
+        }
+        renderTiles() {
+            this.tilesLayer.innerHTML = ''; const w = this.tilesLayer.clientWidth, gap = 8, sz = (w - gap * (this.gridSize - 1)) / this.gridSize;
+            for (let r = 0; r < this.gridSize; r++) for (let c = 0; c < this.gridSize; c++) {
+                const tile = this.grid[r][c]; if (!tile) continue;
+                const el = document.createElement('div'); el.className = 'arrow-tile'; el.id = tile.id;
+                el.style.width = sz + 'px'; el.style.height = sz + 'px'; el.style.left = (c * (sz + gap)) + 'px'; el.style.top = (r * (sz + gap)) + 'px';
+                el.style.backgroundColor = tile.dir.color; el.innerHTML = ARROW_SVG; el.querySelector('svg').style.transform = 'rotate(' + tile.dir.rot + 'deg)';
+                el.onclick = () => this.handleTileClick(r, c, el); this.tilesLayer.appendChild(el);
+            }
+        }
+        handleTileClick(r, c, el) {
+            if (this.isAnimating || this.movesLeft <= 0) return;
+            const tile = this.grid[r][c]; if (!tile) return;
+            if (this.isPathClearOnBoard(this.grid, r, c, tile.dir)) {
+                this.isAnimating = true; this.sound.playSlide(); this.movesLeft--; this.grid[r][c] = null;
+                const dist = this.tilesLayer.clientWidth + 100;
+                el.style.transform = 'translate(' + (tile.dir.dc * dist) + 'px,' + (tile.dir.dr * dist) + 'px)'; el.style.opacity = '0';
+                setTimeout(() => { el.remove(); this.isAnimating = false; this.updateUI(); this.checkGameState(); }, 280);
+            } else {
+                this.sound.playBlocked(); this.movesLeft--; this.updateUI(); el.classList.remove('shake'); void el.offsetWidth; el.classList.add('shake'); this.checkGameState();
+            }
+        }
+        showHint() {
+            for (let r = 0; r < this.gridSize; r++) for (let c = 0; c < this.gridSize; c++) {
+                const t = this.grid[r][c]; if (t && this.isPathClearOnBoard(this.grid, r, c, t.dir)) {
+                    const el = document.getElementById(t.id); if (el) { el.style.boxShadow = '0 0 0 4px #fff'; setTimeout(() => el.style.boxShadow = '', 700); } return;
+                }
+            }
+        }
+        getRemaining() { let n = 0; for (let r = 0; r < this.gridSize; r++) for (let c = 0; c < this.gridSize; c++) if (this.grid[r][c]) n++; return n; }
+        updateUI() { this.levelDisplay.textContent = this.level; this.arrowsLeftDisplay.textContent = this.getRemaining(); this.movesDisplay.textContent = this.movesLeft; this.movesDisplay.classList.toggle('low', this.movesLeft <= 3); }
+        checkGameState() {
+            if (this.getRemaining() === 0) { this.sound.playWin(); this.modalTitle.textContent = 'Level ' + this.level + ' Cleared! 🎉'; this.modalMessage.textContent = 'शानदार!'; this.modalActionBtn.textContent = 'Next Level ➔'; this.modalActionBtn.onclick = () => this.startLevel(this.level + 1); this.modal.classList.add('active'); }
+            else if (this.movesLeft <= 0) { this.modalTitle.textContent = 'Out of Moves! 😅'; this.modalMessage.textContent = 'फिर से प्रयास करें!'; this.modalActionBtn.textContent = 'Try Again 🔄'; this.modalActionBtn.onclick = () => this.restartLevel(); this.modal.classList.add('active'); }
+        }
+    }
+    window.addEventListener('DOMContentLoaded', () => new ArrowPuzzleGame());
+<\/script>
+</body>
+</html>`;
+
         const modal = document.getElementById('gameModal');
         const frame = document.getElementById('gameFrame');
         const modalTitle = document.getElementById('gameModalTitle');
-        const directTabLink = document.getElementById('openDirectTab');
 
-        function openLocalGame(title, filePath) {
-            modalTitle.textContent = `🎮 ${title} (${filePath})`;
-            frame.src = filePath;
-            directTabLink.href = filePath;
+        function openGameByKey(key) {
+            if (key === 'levelDevil') {
+                modalTitle.textContent = '🎮 Level Devil';
+                frame.srcdoc = LEVEL_DEVIL_HTML;
+            } else if (key === 'arrowPuzzle') {
+                modalTitle.textContent = '🎯 Arrow Puzzle';
+                frame.srcdoc = ARROW_PUZZLE_HTML;
+            }
             modal.classList.add('open');
             document.body.style.overflow = 'hidden';
         }
 
-        function closeLocalGame() {
+        function closeGameModal() {
             modal.classList.remove('open');
-            frame.src = '';
+            frame.srcdoc = '';
             document.body.style.overflow = '';
         }
 
-        // Close on backdrop click or Escape key
         modal.addEventListener('click', (e) => {
-            if (e.target === modal) closeLocalGame();
+            if (e.target === modal) closeGameModal();
         });
 
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape' && modal.classList.contains('open')) {
-                closeLocalGame();
+                closeGameModal();
             }
         });
     </script>
